@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: azure;
+}
+
+body h1{
+    font-size: 35px;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    position: relative;
+    top: 15px;
+}
+
+
+.container {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: start;
+    height: 18rem;
+    background-color: rgb(71, 71, 71);
+    width: 3rem;
+    border-radius: 5px;
+    gap: 20px;
+    margin: 50px auto;
+}
+
+
+.red,
+.green,
+.yellow {
+    position: relative;
+    background-color: rgb(71, 71, 71);
+    top: 15px;
+}
+
+.red {
+    background-color: red;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+}
+
+
+.green {
+    border: 2px solid green;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+}
+
+
+.yellow {
+    border: 2px solid yellow;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+}
+
+.buttonBox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 20px;
+}
+
+.redbtn,
+.greenbtn,
+.yellowbtn {
+    padding: 10px;
+    border: 2px solid black;
+    cursor: pointer;
+}
+
+.redbtn:hover {
+    background-color: red;
+    color: white;
+    transition: 0.3s;
+}
+
+.greenbtn:hover {
+    background-color: green;
+    color: white;
+    transition: 0.3s;
+}
+
+.yellowbtn:hover {
+    background-color: yellow;
+    color: black;
+    transition: 0.3s;
+}
+
+
+
+/* OFF button code   */
+
+
+.red {
+    background-color: red;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+}
+
+
+.green {
+    border: 2px solid green;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+}
+
+
+.yellow {
+    border: 2px solid yellow;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+}
+
+.offbuttonBox {
+    display: flex;
+    position: relative;
+    top: 20px;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.offredbtn,
+.offgreenbtn,
+.offyellowbtn {
+    padding: 10px;
+    border: 2px solid black;
+    cursor: pointer;
+}
+
+.offredbtn:hover {
+    background-color: red;
+    color: white;
+    transition: 0.3s;
+}
+
+.offgreenbtn:hover {
+    background-color: green;
+    color: white;
+    transition: 0.3s;
+}
+
+.offyellowbtn:hover {
+    background-color: yellow;
+    color: black;
+    transition: 0.3s;
+}
